@@ -25,8 +25,6 @@ body {
   margin: auto;
 }
 
-/* HEADER */
-
 header {
   text-align: center;
   margin-bottom: 42px;
@@ -56,15 +54,11 @@ header p {
   letter-spacing: 5px;
 }
 
-/* MAIN GRID */
-
 .grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 18px;
 }
-
-/* CARDS */
 
 .card {
   background: #11100F;
@@ -109,8 +103,6 @@ header p {
   margin-top: 20px;
 }
 
-/* PUBLICATION LINK */
-
 .publication-link {
   display: inline-block;
   margin-top: 20px;
@@ -127,8 +119,6 @@ header p {
   color: #ffffff;
   border-color: #F5E9DE;
 }
-
-/* SOCIAL LINKS */
 
 .social-links {
   display: grid;
@@ -154,8 +144,6 @@ header p {
   border-color: #D8BFA9;
 }
 
-/* SPOTIFY */
-
 .spotify {
   grid-column: 1 / -1;
 }
@@ -168,8 +156,6 @@ header p {
   margin-top: 22px;
 }
 
-/* FOOTER */
-
 footer {
   text-align: center;
   margin-top: 35px;
@@ -177,8 +163,6 @@ footer {
   font-size: 10px;
   letter-spacing: 2px;
 }
-
-/* MOBILE */
 
 @media (max-width: 600px) {
   body {
@@ -208,8 +192,6 @@ footer {
 
 <div class="container">
 
-  <!-- HEADER -->
-
   <header>
     <h1>PRIVATE EDITION</h1>
     <p>an archive of things I love.</p>
@@ -218,85 +200,51 @@ footer {
 
   <main class="grid">
 
-    <!-- 01: PUBLICATION -->
-
     <section class="card">
-
       <div class="number">01 / PUBLICATION</div>
-
       <h2>MIDNIGHT.NEWS</h2>
-
       <p class="description">
         Every hour has a story.
       </p>
-
       <div class="small-label">NOW LIVE ✦</div>
-
       <a class="publication-link"
          href="https://xinasia.github.io/MIDNIGHT.NEWS/"
          target="_blank"
          rel="noopener noreferrer">
         EXPLORE THE EDITION ↗
       </a>
-
     </section>
 
-
-    <!-- 02: SOCIALS -->
-
     <section class="card">
-
       <div class="number">02 / ELSEWHERE</div>
-
       <h2>Find me.</h2>
-
       <p class="description">
         little corners of the internet.
       </p>
-
       <div class="social-links">
-
         <a href="https://pinterest.com/chrisxy_xin/_profile/"
            target="_blank"
            rel="noopener noreferrer">
           PINTEREST ↗
         </a>
-
-        <a href="https://www.tiktok.com/@chrisxy.xin"
-           target="_blank"
-           rel="noopener noreferrer">
-          TIKTOK ↗
-        </a>
-
       </div>
-
     </section>
 
-
-    <!-- 03: SPOTIFY -->
-
     <section class="card spotify">
-
       <div class="number">03 / LISTEN</div>
-
       <h2>My Soundtrack.</h2>
-
       <p class="description">
         songs, moods & little moments.
       </p>
-
       <iframe
         src="https://open.spotify.com/embed/playlist/0CQjIpg3pmaO6V1lfR7wCX?utm_source=generator&theme=0"
         height="352"
         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
         loading="lazy">
       </iframe>
-
     </section>
 
   </main>
-
-  <!-- FOOTER -->
 
   <footer>
     PRIVATE EDITION · EST. 2026
